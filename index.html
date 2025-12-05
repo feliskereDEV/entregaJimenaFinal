@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galleria D'Stefano</title>
+    <link rel="stylesheet" href="./style.css"></link>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="encabezado-sitio">
+        <nav class="navegacion-principal">
+            <ul>
+                <li><a href="#inicio" class="enlace-nav">Inicio</a></li>
+                <li><a href="#artista" class="enlace-nav">Artista</a></li>
+                <li><a href="#exposiciones" class="enlace-nav">Exposiciones</a></li>
+                <li><a href="#reserva" class="enlace-nav">Reservar Visita</a></li> 
+                <li><a href="#contacto" class="enlace-nav">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <h1 class="titulo">Galleria d'arte</h1>
+
+        <div class="caja-principal">
+            <h2 class="subtitulo"><i>La vita è dura, l'arte la ammorbidisce</i></h2>
+            <p class="texto">
+                La Galeria D'Stefano es una representación interna del mundo que acontece a la mente del gran artista Carlé D'Stefano, un artista orientado a las pinturas abstractas, metódicas y lúcidas sobre la época medieval.
+            </p>
+        </div>
+        
+        <section class="info-artista" id="artista">
+            <h2 class="titulo-artista">Carlé D'Stefano: El Maestro Abstracto</h2>
+            <div class="detalles-artista">
+                <div class="imagen-artista">
+                    <img src="assets/perfil.png" alt="Retrato de Carlé D'Stefano, el artista">
+                </div>
+                <div class="bio-artista">
+                    <h3 class="subtitulo-bio">Trayectoria y Filosofía</h3>
+                    <p class="texto">
+                        Nacido en Sicilia en 1955, D'Stefano fusiona las técnicas del Renacimiento con el expresionismo abstracto moderno. Su obra se caracteriza por el uso de paletas terrosas y profundas, buscando evocar la melancolía y la grandeza de los castillos medievales. Cada pincelada es un diálogo entre la historia y la emoción pura.
+                    </p>
+                    <div class="caja-cita">
+                        <blockquote class="cita-artista">
+                            "El arte no debe decorar, debe ser el eco silencioso de una época."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="galeria" id="exposiciones">
+            <h2 class="titulo-galeria">Exposiciones destacadas</h2>
+            <div class="rejilla-galeria">
+                <div class="caja-arte">
+                    <img src="assets/1.jpg" alt="Obra de arte 1: La Corona de Ébano">
+                    <div class="descripcion-arte">
+                        <p>La Corona de Ébano (1998)<br>Óleo sobre lienzo</p>
+                    </div>
+                </div>
+                <div class="caja-arte">
+                    <img src="assets/2.jpg" alt="Obra de arte 2: El Silencio del Guerrero">
+                    <div class="descripcion-arte">
+                        <p>El Silencio del Guerrero (2005)<br>Textura y pigmento</p>
+                    </div>
+                </div>
+                <div class="caja-arte">
+                    <img src="assets/3.jpg" alt="Obra de arte 3: La Última Misa">
+                    <div class="descripcion-arte">
+                        <p>La Última Misa (2010)<br>Acrílico y pan de oro</p>
+                    </div>
+                </div>
+                <div class="caja-arte">
+                    <img src="assets/4.jpg" alt="Obra de arte 4: Muros de Arena">
+                    <div class="descripcion-arte">
+                        <p>Muros de Arena (2018)<br>Óleo abstracto</p>
+                    </div>
+                </div>
+                <div class="caja-arte">
+                    <img src="assets/5.jpg" alt="Obra de arte 5: El Juramento Olvidado">
+                    <div class="descripcion-arte">
+                        <p>El Juramento Olvidado (2022)<br>Tinta sobre papel</p>
+                    </div>
+                </div>
+                <div class="caja-arte">
+                    <img src="assets/6.jpg" alt="Obra de arte 6: Las Cenizas de Bizancio">
+                    <div class="descripcion-arte">
+                        <p>Las Cenizas de Bizancio (2023)<br>Óleo e incrustaciones</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <section id="reserva" class="seccion-reserva">
+        <h2 class="titulo-reserva">Reserva tu Visita Guiada Exclusiva</h2>
+        <form class="formulario-visita">
+            
+            <div class="grupo-campo">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+            </div>
+            
+            <div class="grupo-opciones">
+                <h3 class="subtitulo-form">Selecciona el Foco de la Visita (Múltiples Opciones):</h3>
+                
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="foco1" name="foco[]" value="Abstracto">
+                    <label for="foco1">Arte Abstracto y Técnicas Modernas</label>
+                </div>
+
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="foco2" name="foco[]" value="Medieval">
+                    <label for="foco2">Influencia Medieval y Contexto Histórico</label>
+                </div>
+
+                <div class="opcion-checkbox">
+                    <input type="checkbox" id="foco3" name="foco[]" value="Coleccion" checked>
+                    <label for="foco3">Recorrido por la Colección Completa</label>
+                </div>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="fecha">Fecha Preferida</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+
+            <button type="submit" class="boton-enviar">Confirmar Reserva</button>
+        </form>
+    </section>
+    
+    <footer class="pie-sitio" id="contacto">
+        <div class="contenido-pie">
+            <h3 class="titulo-pie">Contáctanos</h3>
+            
+            <div class="redes-sociales">
+                <a href="#" class="icono-red" aria-label="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="icono-red" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="mailto:contacto@galleriadstefano.com" class="icono-red" aria-label="Enviar correo electrónico"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <p class="contacto-pie">Ubicación: Via dell'Arte, Roma | Teléfono: +39 06 1234 5678</p>
+            <p class="texto-pie derechos">&copy; 2025 Galleria D'Stefano. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <a href="https://wa.me/390612345678" target="_blank" class="boton-whatsapp" aria-label="Chatear con nosotros por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
